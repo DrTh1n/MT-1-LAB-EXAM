@@ -1,0 +1,23 @@
+{
+  "name": "mt1-labexam",
+  "version": "1.0.0",
+  "description": "MT1 Lab Exam - Hospital Patient Management Web Application (Node.js HTTP module + Express.js REST API)",
+  "main": "httpServer.js",
+  "scripts": {
+    "start:http": "node httpServer.js",
+    "start:express": "node expressApp.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "http-module",
+    "fs-module",
+    "rest-api",
+    "hospital-management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
